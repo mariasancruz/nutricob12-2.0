@@ -1,0 +1,22 @@
+NutriCob12 · nueva web
+
+CÓMO VERLA
+  Descomprime la carpeta y abre index.html con doble clic. No necesita servidor.
+
+CÓMO PUBLICARLA
+  Sube la carpeta completa, respetando las subcarpetas, a un alojamiento de archivos
+  estáticos (Netlify, GitHub Pages, Cloudflare Pages o tu hosting).
+  La web actual parece hecha con Carrd, que no permite subir estos archivos:
+  habría que alojarla fuera y apuntar allí el dominio nutricob12.com.
+
+ARCHIVOS
+  index.html                 contenido y estructura (comentado)
+  css/styles.css             aspecto y versión móvil (comentado)
+  js/main.js                 menú, pestañas, copiar correo (comentado)
+  js/scenes.js               las tres animaciones (comentado)
+  js/molecules.js            convierte los datos en objetos 3D (comentado)
+  js/models/*.js             datos de los modelos, generados automáticamente
+  js/three.min.js            librería Three.js 0.160 (MIT), sin modificar.
+                             Muestra en consola un aviso de formato antiguo; no afecta.
+  fonts/                     Bricolage Grotesque e Instrument Sans (licencia OFL)
+  tools/convertir_modelos.py regenera js/models a partir de los .obj (comentado)
